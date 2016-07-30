@@ -107,5 +107,20 @@ gulp.task('build', ['styles']['imagemin'], function() {
 });
 ```
 - npm init
+- add dev dependencies to `package.json`
+```js
+  "devDependencies": {
+    "browser-sync": "^2.12.10",
+    "gulp": "^3.9.1",
+    "gulp-autoprefixer": "^3.1.0",
+    "gulp-concat": "^2.6.0",
+    "gulp-connect-php": "0.0.7",
+    "gulp-imagemin": "^3.0.1",
+    "gulp-minify-css": "^1.2.4",
+    "gulp-rename": "^1.2.2",
+    "gulp-sass": "^2.3.1",
+    "gulp-uglify": "^1.5.3"
+  }
+```
 - npm install --save-dev gulp
 - gulp serve
