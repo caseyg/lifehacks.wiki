@@ -123,4 +123,6 @@ gulp.task('build', ['styles']['imagemin'], function() {
   }
 ```
 - npm install --save-dev gulp
+- setup panel admin
+- php -S localhost:8000
 - gulp serve
