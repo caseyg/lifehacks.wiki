@@ -106,3 +106,6 @@ gulp.task('build', ['styles']['imagemin'], function() {
     .pipe(gulp.dest('./assets/css/dist'))  // Outputs minified CSS to /assets/dist
 });
 ```
+- npm init
+- npm install --save-dev gulp
+- gulp serve
