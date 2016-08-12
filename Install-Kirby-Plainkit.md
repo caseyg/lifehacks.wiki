@@ -1,5 +1,6 @@
 - https://github.com/new
 - git clone --recursive https://github.com/getkirby/starterkit.git NEWREPO
+- cd NEWREPO
 - git remote set-url origin https://github.com/caseyg/NEWREPO.git
 - git push -u origin master
 - add `gulpfile.js`
